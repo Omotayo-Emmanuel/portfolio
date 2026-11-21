@@ -9,7 +9,7 @@ or backend and can be deployed directly to GitHub Pages.
 .
 ├── index.html                  # Hero, featured projects, about, volunteer, footer
 ├── style.css                   # Shared styles
-├── script.js                   # Mobile menu, active navigation and footer year
+├── script.js                   # Mobile menu, active navigation, shared footer and footer year
 ├── .nojekyll                   # Tells GitHub Pages to serve files as-is
 ├── README.md
 ├── assets/
