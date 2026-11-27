@@ -23,22 +23,21 @@
 <main id="main" class="case">
 <div class="wrap">
 <p><a class="back" href="../index.html#projects">← All projects</a></p>
+<header class="case-head">
 <h1>Custom Facial Recognition System</h1>
-<img src="../assets/project-facial-recognition.jpg" alt="Preview of the Brain Tumour Classification project" class="case-study-hero-img" width="800" height="450" loading="eager">
 <p class="lead">Developed a customizable facial recognition system using Xception transfer learning and a two-phase training strategy to identify specific individuals while gracefully handling unknown faces.</p>
+</header>
+<figure class="case-hero"><img src="../assets/project-facial-recognition.jpg" alt="Preview of the Custom Facial Recognition System project" class="case-study-hero-img" width="800" height="450" loading="eager"></figure>
 <div class="actions"><a class="btn btn-primary" href="https://github.com/Omotayo-Emmanuel/Facial_recognition" rel="noopener">View on GitHub</a><a class="btn btn-secondary" href="mailto:emmanuelomotayo720@gmail.com">Email me</a></div>
-
-<h2>Problem</h2>
-<p>Build a customizable facial recognition system that can be trained to recognize members of a specific group without relying on closed-source solutions, while handling outliers.</p>
-<h2>Data</h2><p>Pre-prepared dataset with images organized per person plus an “Unknown” class. 30–50 images per person are recommended.</p>
-<h2>Approach</h2>
-<ul><li>Transfer learning with Xception.</li><li>Custom head: GlobalAveragePooling2D → Dropout (0.5) → Dense (128, ReLU) → Dropout (0.3) → Output.</li><li>Two-phase training: frozen base first, then fine-tuning the top layers.</li><li>Automatic class weighting for imbalanced datasets.</li><li>Adjustable confidence threshold (default 0.7) for “Unknown” detection.</li></ul>
-<h2>Stack</h2>
-<div class="table-wrap"><table><thead><tr><th scope="col">Technology</th></tr></thead><tbody><tr><td>Python</td></tr><tr><td>TensorFlow</td></tr><tr><td>Keras</td></tr><tr><td>Xception</td></tr><tr><td>OpenCV</td></tr><tr><td>Streamlit</td></tr></tbody></table></div>
-<h2>Results</h2>
+<section class="case-results" aria-labelledby="results-h"><h2 id="results-h">Results</h2>
 <p>A working Streamlit application supporting custom model training, real-time inference with confidence scores, training visualization and a face-capture utility.</p>
-<h2>What I’d improve</h2>
-<p>Add quantitative evaluation metrics (e.g., per-class precision, recall and F1-score) and a public demo deployment.</p>
+</section>
+<section class="case-row"><h2>Problem</h2><div><p>Build a customizable facial recognition system that can be trained to recognize members of a specific group without relying on closed-source solutions, while handling outliers.</p></div></section>
+<section class="case-row"><h2>Data</h2><div><p>Pre-prepared dataset with images organized per person plus an “Unknown” class. 30–50 images per person are recommended.</p></div></section>
+<section class="case-row"><h2>Approach</h2><ol class="steps"><li>Transfer learning with Xception.</li><li>Custom head: GlobalAveragePooling2D → Dropout (0.5) → Dense (128, ReLU) → Dropout (0.3) → Output.</li><li>Two-phase training: frozen base first, then fine-tuning the top layers.</li><li>Automatic class weighting for imbalanced datasets.</li><li>Adjustable confidence threshold (default 0.7) for “Unknown” detection.</li></ol></section>
+<section class="case-row"><h2>Stack</h2><ul class="stack-chips"><li class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="" width="24" height="24" loading="lazy" onerror="this.remove()"><span>Python</span></li><li class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tensorflow/tensorflow-original.svg" alt="" width="24" height="24" loading="lazy" onerror="this.remove()"><span>TensorFlow</span></li><li class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/keras/keras-original.svg" alt="" width="24" height="24" loading="lazy" onerror="this.remove()"><span>Keras</span></li><li class="chip"><span class="mono" aria-hidden="true">XC</span><span>Xception</span></li><li class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/opencv/opencv-original.svg" alt="" width="24" height="24" loading="lazy" onerror="this.remove()"><span>OpenCV</span></li><li class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/streamlit/streamlit-original.svg" alt="" width="24" height="24" loading="lazy" onerror="this.remove()"><span>Streamlit</span></li></ul></section>
+<aside class="callout"><h2>What I’d improve</h2><p>Add quantitative evaluation metrics (e.g., per-class precision, recall and F1-score) and a public demo deployment.</p></aside>
+<nav class="case-pager" aria-label="More projects"><a class="prev" href="vaw-mental-health.html"><span class="dir">← Previous project</span><span>VAW Effects on Mental Health</span></a><a class="next" href="adaptive-tutor.html"><span class="dir">Next project →</span><span>Adaptive Intelligent Tutoring System (Final Year Project)</span></a></nav>
 </div>
 </main>
 <footer class="site-footer" id="contact" data-root="../"><noscript><div class="wrap"><p class="copy">Email: <a href="mailto:emmanuelomotayo720@gmail.com">emmanuelomotayo720@gmail.com</a></p></div></noscript></footer>

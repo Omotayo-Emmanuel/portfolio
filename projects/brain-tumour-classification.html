@@ -23,22 +23,23 @@
 <main id="main" class="case">
 <div class="wrap">
 <p><a class="back" href="../index.html#projects">← All projects</a></p>
+<header class="case-head">
 <h1>Brain Tumour Classification</h1>
-<img src="../assets/project-brain-tumour.jpg" alt="Preview of the Brain Tumour Classification project" class="case-study-hero-img" width="800" height="450" loading="eager">
 <p class="lead">Engineered a medical imaging model using VGG16 transfer learning to classify brain MRI scans into five categories with ~85–90% accuracy, deployed via Streamlit.</p>
+</header>
+<figure class="case-hero"><img src="../assets/project-brain-tumour.jpg" alt="Preview of the Brain Tumour Classification project" class="case-study-hero-img" width="800" height="450" loading="eager"></figure>
 <div class="actions"><a class="btn btn-primary" href="https://github.com/Omotayo-Emmanuel/brain-tumour-classification" rel="noopener">View on GitHub</a><a class="btn btn-secondary" href="mailto:emmanuelomotayo720@gmail.com">Email me</a></div>
-<p class="muted">No hosted demo yet. Run it locally with <code>streamlit run app.py</code>.</p>
-<h2>Problem</h2>
-<p>Build a deep learning system that can automatically classify brain MRI scans into five categories (Glioma Tumor, Meningioma Tumor, Pituitary Tumor, No Tumor, and an “Unknown” class for external objects or noise) to support medical AI research and education.</p>
-<h2>Data</h2><p>Kaggle and a custom dataset: 12,010 images in total, organized into train, validation and test folders. Test sets were balanced to 224 images per class.</p>
-<h2>Approach</h2>
-<ul><li>Transfer learning with VGG16 (frozen base).</li><li>Custom head: Flatten → Dense (512, ReLU) → Dropout (0.5) → Dense (5, Softmax).</li><li>Image size 224×224, batch size 64, 15 epochs, Adam optimizer (lr = 0.0001).</li><li>Augmentation: rotation, shift, shear, zoom and flip. Dropout used to reduce overfitting.</li></ul>
-<h2>Stack</h2>
-<div class="table-wrap"><table><thead><tr><th scope="col">Technology</th></tr></thead><tbody><tr><td>Python</td></tr><tr><td>TensorFlow</td></tr><tr><td>Keras</td></tr><tr><td>VGG16</td></tr><tr><td>Streamlit</td></tr></tbody></table></div>
-<h2>Results</h2>
-<p>Training accuracy ~95%, validation accuracy ~85–90%, test accuracy ~85%.</p>
-<h2>What I’d improve</h2>
-<p>Add confidence thresholding and explainability (e.g., Grad-CAM) to show which MRI regions drove the prediction, making the tool more trustworthy for educational demonstrations.</p>
+<p class="muted case-note">No hosted demo yet. Run it locally with <code>streamlit run app.py</code>.</p>
+<section class="case-results" aria-labelledby="results-h"><h2 id="results-h">Results</h2>
+<p class="sr-only">Training accuracy ~95%, validation accuracy ~85–90%, test accuracy ~85%.</p>
+<ul class="case-stats" aria-hidden="true"><li><span class="stat-val">~95%</span><span class="stat-label">Training accuracy</span></li><li><span class="stat-val">~85–90%</span><span class="stat-label">Validation accuracy</span></li><li><span class="stat-val">~85%</span><span class="stat-label">Test accuracy</span></li></ul>
+</section>
+<section class="case-row"><h2>Problem</h2><div><p>Build a deep learning system that can automatically classify brain MRI scans into five categories (Glioma Tumor, Meningioma Tumor, Pituitary Tumor, No Tumor, and an “Unknown” class for external objects or noise) to support medical AI research and education.</p></div></section>
+<section class="case-row"><h2>Data</h2><div><p>Kaggle and a custom dataset: 12,010 images in total, organized into train, validation and test folders. Test sets were balanced to 224 images per class.</p></div></section>
+<section class="case-row"><h2>Approach</h2><ol class="steps"><li>Transfer learning with VGG16 (frozen base).</li><li>Custom head: Flatten → Dense (512, ReLU) → Dropout (0.5) → Dense (5, Softmax).</li><li>Image size 224×224, batch size 64, 15 epochs, Adam optimizer (lr = 0.0001).</li><li>Augmentation: rotation, shift, shear, zoom and flip. Dropout used to reduce overfitting.</li></ol></section>
+<section class="case-row"><h2>Stack</h2><ul class="stack-chips"><li class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="" width="24" height="24" loading="lazy" onerror="this.remove()"><span>Python</span></li><li class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tensorflow/tensorflow-original.svg" alt="" width="24" height="24" loading="lazy" onerror="this.remove()"><span>TensorFlow</span></li><li class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/keras/keras-original.svg" alt="" width="24" height="24" loading="lazy" onerror="this.remove()"><span>Keras</span></li><li class="chip"><span class="mono" aria-hidden="true">VGG</span><span>VGG16</span></li><li class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/streamlit/streamlit-original.svg" alt="" width="24" height="24" loading="lazy" onerror="this.remove()"><span>Streamlit</span></li></ul></section>
+<aside class="callout"><h2>What I’d improve</h2><p>Add confidence thresholding and explainability (e.g., Grad-CAM) to show which MRI regions drove the prediction, making the tool more trustworthy for educational demonstrations.</p></aside>
+<nav class="case-pager" aria-label="More projects"><a class="next" href="vaw-mental-health.html"><span class="dir">Next project →</span><span>VAW Effects on Mental Health</span></a></nav>
 </div>
 </main>
 <footer class="site-footer" id="contact" data-root="../"><noscript><div class="wrap"><p class="copy">Email: <a href="mailto:emmanuelomotayo720@gmail.com">emmanuelomotayo720@gmail.com</a></p></div></noscript></footer>
